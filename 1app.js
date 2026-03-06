@@ -248,8 +248,10 @@ btnExport.addEventListener("click", () => {
 
   URL.revokeObjectURL(url);
 });
+<script src="1app.js"></script>
 
 // init
 newDuel();
 renderTop();
+
 refreshQuestion();
